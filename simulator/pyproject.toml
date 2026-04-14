@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "iebcs_sim"
+version = "0.1.0"
+description = "IEBCS DVS sensor simulator"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy",
+    "opencv-python",
+    "tqdm",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "mypy",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["iebcs_dvs*"]
+
+[tool.setuptools.package-dir]
+"" = "src"
+
+# For better Pylance/IDE support with editable installs
+[tool.setuptools.package-data]
+"*" = ["py.typed"]

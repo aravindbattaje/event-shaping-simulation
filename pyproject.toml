@@ -1,0 +1,24 @@
+[project]
+name = "event-shaping-simulation"
+version = "0.1.0"
+description = "A-CMAX (Active Contrast Maximization) in a simulated event-camera environment"
+authors = [
+    { name = "Aravind Battaje" },
+]
+license = "GPL-3.0-or-later"
+requires-python = "==3.11.*"
+dependencies = [
+    "iebcs-sim",
+    "image-warped-events",
+    "matplotlib",
+    "numba>=0.64.0",
+    "scipy",
+    "tyro>=1.0.10",
+]
+
+[tool.uv.sources]
+iebcs-sim = { workspace = true }
+image-warped-events = { workspace = true }
+
+[tool.uv.workspace]
+members = ["simulator", "iwe"]

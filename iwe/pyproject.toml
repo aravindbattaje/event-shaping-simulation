@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "image_warped_events"
+version = "0.1.0"
+description = "Image Warped Events library for event camera sharpness evaluation"
+requires-python = ">=3.9"
+dependencies = [
+    "torch",
+    "torchvision",
+    "numpy",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "mypy",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["image_warped_events*"]
+
+[tool.setuptools.package-dir]
+"" = "src"
+
+# For better Pylance/IDE support with editable installs
+[tool.setuptools.package-data]
+"*" = ["py.typed"]
