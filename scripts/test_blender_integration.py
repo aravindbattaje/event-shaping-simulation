@@ -11,7 +11,7 @@ This script is useful for verifying that:
 3. The basic control loop structure is correct
 
 Usage:
-    blender scripts/scenes/fixation_cube.blend --python scripts/test_run_closed_loop.py
+    blender scripts/scenes/fixation_cube.blend --python scripts/test_blender_integration.py
 """
 from __future__ import annotations
 

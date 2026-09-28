@@ -54,7 +54,7 @@ This will:
 ### Running Scripts with Blender
 
 ```bash
-blender scripts/scenes/fixation_cube.blend --python scripts/test_run_closed_loop.py
+blender scripts/scenes/fixation_cube.blend --python scripts/test_blender_integration.py
 ```
 
 Or for the full fixation control:
